@@ -1,0 +1,9 @@
+Flask==3.0.3
+flask-cors==4.0.1
+python-dotenv==1.0.1
+pymongo==4.8.0
+selenium==4.23.1
+webdriver-manager==4.0.2
+vaderSentiment==3.3.2
+textblob==0.18.0.post0
+ print("Flipkart:", scrape_flipkart("iPhone 16 Plus", 5))
